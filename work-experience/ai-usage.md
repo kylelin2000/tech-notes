@@ -38,3 +38,15 @@
 ## 5. 輔助 operation
 
 使用 Hermes Agent 處理一部分輔助 operation 的工作，架構見 [hermes-agent.md](hermes-agent.md)。
+
+## 6. 使用過的工具
+
+CLI：
+
+- Claude Code（Claude CLI）
+- Codex CLI
+- OpenCode CLI
+
+瀏覽器擴充功能：
+
+- Claude in Chrome（Claude 的 Chrome extension）
